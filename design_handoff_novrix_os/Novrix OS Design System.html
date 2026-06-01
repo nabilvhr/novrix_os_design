@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Novrix OS · Design System</title>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@300;400;450;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="os/base.css" />
+<link rel="stylesheet" href="os/components.css" />
+<link rel="stylesheet" href="os/ds.css" />
+</head>
+<body>
+
+<nav class="ds-nav">
+  <div class="in">
+    <span class="brand"><span class="nv-mark" style="width:22px;height:22px"></span>no<span class="x">v</span>rix OS</span>
+    <a href="#principles">Principles</a>
+    <a href="#color">Color</a>
+    <a href="#type">Type</a>
+    <a href="#system">System</a>
+    <a href="#icons">Icons</a>
+    <a href="#agents">Agents</a>
+    <a href="#controls">Controls</a>
+    <a href="#autonomy">Autonomy</a>
+    <a href="#approval">Approval card</a>
+    <a href="#data">Data</a>
+    <span class="ds-theme-toggle" id="theme-toggle"><button data-t="light" class="on">Light</button><button data-t="dark">Dark</button></span>
+  </div>
+</nav>
+
+<div class="ds">
+
+  <header class="ds-hero">
+    <div>
+      <div class="eyebrow" style="margin-bottom:18px">Agency Operating System · Component Library v01</div>
+      <h1>Novrix OS<br/><em>design system</em></h1>
+    </div>
+    <div class="meta">
+      AI-FIRST · SUPERVISE BY EXCEPTION<br/>
+      SIGNAL DIRECTION · BURNT-ORANGE ACCENT<br/>
+      LIGHT + DARK · DESKTOP-FIRST<br/>
+      <b>BUILD-READY FOR CLAUDE CODE</b>
+    </div>
+  </header>
+
+  <!-- PRINCIPLES -->
+  <section class="ds-sec" id="principles">
+    <div class="sh"><div class="n">00 / PRINCIPLES</div><h2>Five rules the UI obeys</h2><p class="note">This handles money and legal documents. It should feel trustworthy and quiet even though agents are doing a lot of work behind the scenes. The human reviews, approves, edits, or rejects — they don't do data entry.</p></div>
+    <div class="ds-grid"><div class="lbl">Principles</div><div class="principle-grid">
+      <div class="principle"><div class="pn">01</div><h3>Calm, not busy</h3><p>Quiet surfaces, strong hierarchy, one accent. Orange is reserved for live data and the things that need a human.</p></div>
+      <div class="principle"><div class="pn">02</div><h3>Transparency over magic</h3><p>Every agent action shows what it did, why, and its confidence. Never a black box.</p></div>
+      <div class="principle"><div class="pn">03</div><h3>Glance-able</h3><p>Owners understand status in seconds. Big numbers, tabular figures, clear deltas.</p></div>
+      <div class="principle"><div class="pn">04</div><h3>Dense where it helps</h3><p>Lists & tables run rich; decision moments (approvals) get focus and air.</p></div>
+      <div class="principle"><div class="pn">05</div><h3>Reversible & audited</h3><p>Every automated action is undoable and logged. Trust is the entire product.</p></div>
+    </div></div>
+  </section>
+
+  <!-- BRAND -->
+  <section class="ds-sec" id="brand">
+    <div class="sh"><div class="n">01 / BRAND</div><h2>Mark &amp; wordmark</h2><p class="note">The Novrix mark — a burnt-orange circle overlapping an ink rounded square — sits in the dark sidebar rail. The wordmark sets in Bricolage Grotesque with a rotated orange <em>v</em>.</p></div>
+    <div class="ds-grid"><div class="lbl">Lockups</div><div>
+      <div class="demo" style="gap:40px">
+        <div style="display:flex;align-items:center;gap:12px"><span class="nv-mark" style="width:44px;height:44px"></span><span class="nv-wm" style="color:var(--ink);font-size:30px">no<span class="x">v</span>rix</span></div>
+        <div style="display:flex;align-items:center;gap:12px"><span class="nv-mark" style="width:30px;height:30px"></span><span class="nv-wm" style="color:var(--ink);font-size:21px">no<span class="x">v</span>rix</span></div>
+        <span class="nv-mark" style="width:34px;height:34px"></span>
+      </div>
+      <div class="demo" style="background:var(--rail);margin-top:14px"><span class="nv-mark" style="width:30px;height:30px"></span><span class="nv-wm" style="color:#fff;font-size:21px">no<span class="x" style="color:var(--accent)">v</span>rix</span><span style="color:rgba(255,255,255,.5);font-family:var(--f-mono);font-size:11px;margin-left:auto">ON RAIL · #16130E</span></div>
+      <div class="spec">Mark = orange circle <code>#CC4E1B</code> ∩ ink square <code>#15110D</code> · Wordmark <code>Bricolage Grotesque 700</code>, <code>v</code> rotated −8°.</div>
+    </div></div>
+  </section>
+
+  <!-- COLOR -->
+  <section class="ds-sec" id="color">
+    <div class="sh"><div class="n">02 / COLOR</div><h2>Colour system</h2><p class="note">A warm off-white canvas, near-black ink, and a single burnt-orange accent. Semantic colours are desaturated to stay calm. Everything is a CSS variable and flips for dark mode — toggle top-right to preview.</p></div>
+
+    <div class="ds-grid"><div class="lbl">Core roles</div><div>
+      <table class="tok-table">
+        <tr><td><div class="sw" style="background:var(--canvas)"></div></td><td class="k">--canvas</td><td class="v" id="hx-canvas"></td><td class="use">App background</td></tr>
+        <tr><td><div class="sw" style="background:var(--surface)"></div></td><td class="k">--surface</td><td class="v" id="hx-surface"></td><td class="use">Cards, panels, tables</td></tr>
+        <tr><td><div class="sw" style="background:var(--surface-2)"></div></td><td class="k">--surface-2</td><td class="v" id="hx-surface2"></td><td class="use">Inset / hover / muted fills</td></tr>
+        <tr><td><div class="sw" style="background:var(--rail)"></div></td><td class="k">--rail</td><td class="v" id="hx-rail"></td><td class="use">Sidebar (always dark)</td></tr>
+        <tr><td><div class="sw" style="background:var(--ink)"></div></td><td class="k">--ink</td><td class="v" id="hx-ink"></td><td class="use">Primary text, primary button</td></tr>
+        <tr><td><div class="sw" style="background:var(--mute)"></div></td><td class="k">--mute</td><td class="v" id="hx-mute"></td><td class="use">Meta, captions, labels</td></tr>
+        <tr><td><div class="sw" style="background:var(--hair)"></div></td><td class="k">--hair</td><td class="v" id="hx-hair"></td><td class="use">Borders, dividers</td></tr>
+        <tr><td><div class="sw" style="background:var(--accent)"></div></td><td class="k">--accent</td><td class="v" id="hx-accent"></td><td class="use">Live data · needs-you · CTA</td></tr>
+      </table>
+    </div></div>
+
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Semantic</div><div class="swatch-row">
+      <div class="sw-card"><div class="chip-lg" style="background:var(--pos)"></div><div class="info"><div class="nm">--pos</div><div class="hx">Paid · healthy · won</div></div></div>
+      <div class="sw-card"><div class="chip-lg" style="background:var(--warn)"></div><div class="info"><div class="nm">--warn</div><div class="hx">Due · watch · capacity</div></div></div>
+      <div class="sw-card"><div class="chip-lg" style="background:var(--neg)"></div><div class="info"><div class="nm">--neg</div><div class="hx">Overdue · at-risk</div></div></div>
+      <div class="sw-card"><div class="chip-lg" style="background:var(--info)"></div><div class="info"><div class="nm">--info</div><div class="hx">Auto · onboarding</div></div></div>
+      <div class="sw-card"><div class="chip-lg" style="background:var(--accent-soft)"></div><div class="info"><div class="nm">--accent-soft</div><div class="hx">Tint surfaces</div></div></div>
+    </div></div>
+    <div class="ds-grid" style="margin-top:8px"><div class="lbl"></div><div class="spec">Autonomy maps onto semantics: <b style="color:var(--pos)">Auto → pos</b> · <b style="color:var(--accent)">Propose → accent</b> · <b style="color:var(--info)">Needs-you → info</b>. Confidence uses pos / warn / neg for high / med / low.</div></div>
+  </section>
+
+  <!-- TYPE -->
+  <section class="ds-sec" id="type">
+    <div class="sh"><div class="n">03 / TYPOGRAPHY</div><h2>Type scale</h2><p class="note"><b>Geist</b> runs the entire UI. <b>Bricolage Grotesque</b> is the display voice — page titles, big numbers, empty-state headlines. <b>Geist Mono</b> carries labels, eyebrows and tabular data.</p></div>
+    <div class="ds-grid"><div class="lbl">Scale</div><div class="demo col" style="gap:0">
+      <div class="type-row"><div class="display" style="font-size:40px">Command Center</div><div class="specs">Bricolage · 600 · 40 / -0.04em<br/>PAGE TITLE</div></div>
+      <div class="type-row"><div class="display" style="font-size:30px">$284,300</div><div class="specs">Bricolage · 600 · 30 · tnum<br/>KPI / BIG NUMBER</div></div>
+      <div class="type-row"><div style="font-size:15px;font-weight:600">Section heading</div><div class="specs">Geist · 600 · 15<br/>H2 / CARD TITLE</div></div>
+      <div class="type-row"><div style="font-size:14px">Drafted the May retainer invoice for Maple Field HVAC — review before it sends.</div><div class="specs">Geist · 400 · 14 / 1.5<br/>BODY</div></div>
+      <div class="type-row"><div style="font-size:12.5px;color:var(--mute)">Onboarding completed May 28 · supporting copy</div><div class="specs">Geist · 400 · 12.5<br/>SECONDARY</div></div>
+      <div class="type-row"><div class="eyebrow" style="margin:0">CASH ON HAND · UPDATED 2M AGO</div><div class="specs">Geist Mono · 500 · 10.5 / .12em<br/>EYEBROW / LABEL</div></div>
+      <div class="type-row"><div class="mono" style="font-size:12px">INV-2026-014 · NET 15</div><div class="specs">Geist Mono · 500 · 12<br/>DATA / ID</div></div>
+    </div></div>
+  </section>
+
+  <!-- SYSTEM -->
+  <section class="ds-sec" id="system">
+    <div class="sh"><div class="n">04 / SYSTEM</div><h2>Spacing · radii · elevation</h2><p class="note">An 8-pt spatial grid keeps rhythm tight in dense tables and generous at decision moments. Radii are restrained; elevation is tuned low so cards feel like paper, not balloons.</p></div>
+    <div class="ds-grid"><div class="lbl">Spacing · 8pt</div><div class="demo"><div class="scale-row">
+      <div class="scale-cell"><div class="bar" style="width:6px;height:6px"></div><div class="lbl">6</div></div>
+      <div class="scale-cell"><div class="bar" style="width:8px;height:8px"></div><div class="lbl">8</div></div>
+      <div class="scale-cell"><div class="bar" style="width:12px;height:12px"></div><div class="lbl">12</div></div>
+      <div class="scale-cell"><div class="bar" style="width:16px;height:16px"></div><div class="lbl">16</div></div>
+      <div class="scale-cell"><div class="bar" style="width:20px;height:20px"></div><div class="lbl">20</div></div>
+      <div class="scale-cell"><div class="bar" style="width:28px;height:28px"></div><div class="lbl">28</div></div>
+      <div class="scale-cell"><div class="bar" style="width:40px;height:40px"></div><div class="lbl">40</div></div>
+    </div></div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Radii</div><div class="demo">
+      <div class="scale-cell"><div class="radii-demo" style="border-radius:6px"></div><div class="lbl">sm · 6</div></div>
+      <div class="scale-cell"><div class="radii-demo" style="border-radius:9px"></div><div class="lbl">md · 9</div></div>
+      <div class="scale-cell"><div class="radii-demo" style="border-radius:13px"></div><div class="lbl">lg · 13</div></div>
+      <div class="scale-cell"><div class="radii-demo" style="border-radius:18px"></div><div class="lbl">xl · 18</div></div>
+      <div class="scale-cell"><div class="radii-demo" style="border-radius:999px"></div><div class="lbl">pill</div></div>
+    </div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Elevation</div><div class="demo canvas">
+      <div class="shadow-demo" style="box-shadow:var(--e1)">e1</div>
+      <div class="shadow-demo" style="box-shadow:var(--e2)">e2</div>
+      <div class="shadow-demo" style="box-shadow:var(--e3)">e3</div>
+      <div class="shadow-demo" style="box-shadow:var(--e4)">e4</div>
+    </div></div>
+  </section>
+
+  <!-- ICONS -->
+  <section class="ds-sec" id="icons">
+    <div class="sh"><div class="n">05 / ICONS</div><h2>Iconography</h2><p class="note">A single line set — 1.7px stroke, rounded caps & joins, 24px grid. Navigation, agents, and UI all draw from the same family. Rendered from <code>NX.icon(name)</code>.</p></div>
+    <div class="ds-grid"><div class="lbl">Library</div><div class="icon-wall" data-render="icons"></div></div>
+  </section>
+
+  <!-- AGENTS -->
+  <section class="ds-sec" id="agents">
+    <div class="sh"><div class="n">06 / AGENTS</div><h2>The agent roster</h2><p class="note">Six named specialist agents do the grunt work. Avatars are monochrome (an ink square with the agent's glyph) to stay calm — the <em>name</em> is the identity, the orange spark means "this one wants you". Agent presentation can switch to neutral "System" via Tweaks.</p></div>
+    <div class="ds-grid"><div class="lbl">Specialists</div><div class="agent-roster" data-render="agents"></div></div>
+  </section>
+
+  <!-- CONTROLS -->
+  <section class="ds-sec" id="controls">
+    <div class="sh"><div class="n">07 / CONTROLS</div><h2>Buttons, inputs, chips</h2><p class="note">Ink is the primary surface; accent is the high-intent CTA. Ghosts carry secondary actions. Inputs are quiet until focused, when the orange ring appears.</p></div>
+    <div class="ds-grid"><div class="lbl">Buttons</div><div class="demo">
+      <button class="btn btn-pri">Primary</button>
+      <button class="btn btn-accent">Approve</button>
+      <button class="btn btn-ghost">Ghost</button>
+      <button class="btn btn-quiet">Quiet</button>
+      <button class="btn btn-pos">Mark paid</button>
+      <button class="btn btn-ghost btn-sm">Small</button>
+      <button class="btn btn-pri btn-lg">Large</button>
+    </div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Inputs</div><div class="demo">
+      <div class="field" style="flex:1;min-width:180px"><label>Work email</label><input class="input" value="ops@summithvac.com"/></div>
+      <div class="field" style="flex:1;min-width:160px"><label>Term length</label><select class="select"><option>6 months, auto-renew</option><option>Month-to-month</option></select></div>
+    </div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Chips · badges</div><div class="demo">
+      <span class="chip on">Home Services</span><span class="chip">DTC</span><span class="chip line">Portfolio</span>
+      <span class="badge pos">Paid</span><span class="badge warn">Due</span><span class="badge neg">Overdue</span><span class="badge info">Onboarding</span><span class="badge acc">8 need you</span>
+    </div></div>
+  </section>
+
+  <!-- AUTONOMY -->
+  <section class="ds-sec" id="autonomy">
+    <div class="sh"><div class="n">08 / AUTONOMY</div><h2>Autonomy &amp; confidence</h2><p class="note">Two signature primitives. The <b>autonomy badge</b> tells you how much latitude an agent had on an action. The <b>confidence indicator</b> is subtle, so users trust high-confidence work and scrutinise the low. In Settings, autonomy becomes a three-way toggle per action.</p></div>
+    <div class="ds-grid"><div class="lbl">Autonomy</div><div class="demo" data-render="autonomy"></div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Per-action toggle</div><div class="demo" data-render="autToggle"></div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Confidence</div><div class="demo" data-render="confidence"></div></div>
+  </section>
+
+  <!-- APPROVAL -->
+  <section class="ds-sec" id="approval">
+    <div class="sh"><div class="n">09 / APPROVAL CARD</div><h2>The approval card</h2><p class="note">The most-used component in the product. <b>The AI did / proposes X. [Why] [Confidence] → Approve · Edit · Reject.</b> Three layouts ship: <b>Card</b> (full, with artifact preview), <b>Compact</b> (expandable rows for triage), and <b>Split</b> (summary + live preview side-by-side). Switchable per-user.</p></div>
+    <div class="ds-grid"><div class="lbl">Card</div><div data-render="acard-card" style="max-width:680px"></div></div>
+    <div class="ds-grid" style="margin-top:18px"><div class="lbl">Compact</div><div data-render="acard-row" style="max-width:680px"></div></div>
+    <div class="ds-grid" style="margin-top:18px"><div class="lbl">Split</div><div data-render="acard-split" style="max-width:680px"></div></div>
+  </section>
+
+  <!-- DATA -->
+  <section class="ds-sec" id="data">
+    <div class="sh"><div class="n">10 / DATA</div><h2>KPIs, feed, tables, boards</h2><p class="note">Glance-able money UI: tabular numerals, single-accent sparklines, quiet table chrome, and the calm activity feed that doubles as the audit trail.</p></div>
+    <div class="ds-grid"><div class="lbl">KPI tile</div><div class="kpis" data-render="kpis" style="grid-template-columns:repeat(2,1fr);max-width:560px"></div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Activity feed</div><div class="panel card-pad" data-render="feed" style="max-width:520px"></div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Table</div><div data-render="table" style="max-width:680px"></div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Kanban card</div><div class="demo canvas" data-render="kcard"></div></div>
+    <div class="ds-grid" style="margin-top:14px"><div class="lbl">Meters · donut</div><div class="demo" data-render="meters"></div></div>
+  </section>
+
+  <footer style="margin-top:80px;padding-top:28px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px">
+    <div class="mono" style="font-size:11px;color:var(--mute)">NOVRIX OS · DESIGN SYSTEM v01 · © 2026</div>
+    <div class="mono" style="font-size:11px;color:var(--mute)">Implemented in <b style="color:var(--ink)">os/base.css</b> · <b style="color:var(--ink)">os/components.css</b> · helpers in <b style="color:var(--ink)">os/app.js</b></div>
+  </footer>
+
+</div>
+
+<script src="os/data.js"></script>
+<script src="os/app.js"></script>
+<script src="os/ds.js"></script>
+</body>
+</html>

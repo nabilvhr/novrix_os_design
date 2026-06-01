@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Novrix · Agency OS</title>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@300;400;450;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="os/base.css" />
+<link rel="stylesheet" href="os/components.css" />
+<link rel="stylesheet" href="os/screens.css" />
+</head>
+<body>
+
+<div class="app" data-rail="expanded" data-screen-label="Novrix OS">
+  <aside class="rail"></aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="rail-toggle" id="rail-toggle" title="Toggle sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg></button>
+      <div class="crumb"></div>
+      <div class="top-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" placeholder="Search clients, deals, invoices…" readonly />
+        <span class="kbd">⌘K</span>
+      </div>
+      <div class="top-actions"></div>
+    </header>
+    <main class="page"></main>
+  </div>
+</div>
+
+<script src="os/data.js"></script>
+<script src="os/app.js"></script>
+<script src="os/screen-command.js"></script>
+<script src="os/screen-clients.js"></script>
+<script src="os/screen-workspace.js"></script>
+<script src="os/screen-pipeline.js"></script>
+<script src="os/screen-proposal.js"></script>
+<script src="os/screen-delivery.js"></script>
+<script src="os/screen-prospecting.js"></script>
+<script src="os/screen-billing.js"></script>
+<script src="os/screen-accounting.js"></script>
+<script src="os/screen-settings.js"></script>
+<script src="os/screen-portal.js"></script>
+
+</body>
+</html>
